@@ -1,16 +1,9 @@
-# Autonomous Trading Agent
-
-Fully autonomous trading agent with risk management. Integrates DEX aggregators, yield protocols, cross-chain bridges
-
-## Features
-- 🔥 Built for scale — production-ready
-- 🤖 AI-powered automation
-- ⚡ Fast execution, minimal latency
-
-## Stack
-- Python 3.11+ / TypeScript
-- Browser Use / LangChain
-- Web3 / Solana / EVM
-
-## License
-MIT © 2026 yourddy1
+# Autonomous Trading Agent 🤖
+Multi-strategy: grid + momentum + risk manager.
+```python
+from src.engine import TradingEngine
+from src.risk import RiskManager
+engine=TradingEngine(wallet="0x..."); engine.add_strategy(GridStrategy(90,110))
+await engine.run()
+```
+MIT © yourddy1
